@@ -16,7 +16,7 @@ export function CanvasGlobe({ destination }: CanvasGlobeProps) {
       setCoords(null);
       return;
     }
-    const dest = destination.lowerCase?.() || destination.toLowerCase();
+    const dest = destination.toLowerCase();
     if (dest.includes("goa")) {
       setCoords({ lat: 15.2993, lng: 74.124 });
     } else if (dest.includes("tokyo")) {
